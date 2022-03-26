@@ -37,9 +37,9 @@ vim.opt.winborder= 'rounded'      -- Enable borders on floating window
 -- Tabs, indent
 -----------------------------------------------------------
 vim.opt.expandtab = true        -- Use spaces instead of tabs
-vim.opt.tabstop = 4             -- Number of spaces for a tab
-vim.opt.softtabstop = 4         -- Number of spaces for a tab when editing
-vim.opt.shiftwidth = 4          -- Number of spaces when autoindent
+vim.opt.tabstop = 2             -- Number of spaces for a tab
+vim.opt.softtabstop = 2         -- Number of spaces for a tab when editing
+vim.opt.shiftwidth = 2          -- Number of spaces when autoindent
 vim.opt.smartindent = true      -- Autoindent new lines
 
 -----------------------------------------------------------
