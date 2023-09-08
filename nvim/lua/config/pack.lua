@@ -89,6 +89,12 @@ vim.pack.add({
 
   -- Open file at the last position: vim-lastplace
   'https://github.com/farmergreg/vim-lastplace',
+
+  -- Colorize buffers containing ANSI escape codes: baleia
+  {
+    src = 'https://github.com/m00qek/baleia.nvim',
+    version = 'v1.4.0'
+  },
 })
 
 -- Start plugins setup (use plugins immediately)
