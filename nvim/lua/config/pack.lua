@@ -18,19 +18,21 @@
 -- Load plugins:
 vim.pack.add({
   --[[
-  Colorschemes:
+  Colorscheme:
   The colorscheme should be available when starting Neovim.
-  Current available color schemes: onedark (default), kanagawa, monokai-pro, rose-pine
-  See: /nvim/lua/core/colors.lua
+  Current available color schemes: catppuccin, onedark, kanagawa, monokai-pro, rose-pine
+  See: /nvim/lua/config/colors.lua
   --]]
-  'https://github.com/navarasu/onedark.nvim',       -- OneDark
-  'https://github.com/rebelot/kanagawa.nvim',       -- Kanagawa
-  'https://github.com/loctvl842/monokai-pro.nvim',  -- Monokai Pro
-
   {
-    src = 'https://github.com/rose-pine/neovim',    -- Rosè Pine
-    name = 'rose-pine'
+    src = 'https://github.com/catppuccin/nvim',     -- Catppuccin
+    name = 'catppuccin'
   },
+
+  -- Other color schemes:
+  -- 'https://github.com/navarasu/onedark.nvim',       -- OneDark
+  -- 'https://github.com/rebelot/kanagawa.nvim',       -- Kanagawa
+  -- 'https://github.com/loctvl842/monokai-pro.nvim',  -- Monokai Pro
+  -- { src = 'https://github.com/rose-pine/neovim', name = 'rose-pine' },  -- Rosè Pine
 
   -- Icons: nvim-web-devicons
   'https://github.com/kyazdani42/nvim-web-devicons',
