@@ -18,3 +18,5 @@ require('plugin/nvim-treesitter')
 require('plugin/blink-cmp')
 require('plugin/alpha-nvim')
 
+-- Extensions
+require('config/neovide')
