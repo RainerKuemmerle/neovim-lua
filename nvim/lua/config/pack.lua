@@ -77,8 +77,21 @@ vim.pack.add({
     -- See: https://cmp.saghen.dev/installation
     version = vim.version.range("1.*"),
   },
+
+  -- LaTeX: vimtex
+  'https://github.com/lervag/vimtex',
+
+  -- Git commit: committia
+  'https://github.com/rhysd/committia.vim',
+
+  -- Comment: Comment.nvim
+  'https://github.com/numToStr/Comment.nvim',
+
+  -- Open file at the last position: vim-lastplace
+  'https://github.com/farmergreg/vim-lastplace',
 })
 
 -- Start plugins setup (use plugins immediately)
 require('nvim-autopairs').setup()
 require('gitsigns').setup()
+require('Comment').setup()
